@@ -1,0 +1,6 @@
+base-devel
+pipewire
+pipewire-audio
+pipewire-pulse
+pipewire-alsa
+wireplumber

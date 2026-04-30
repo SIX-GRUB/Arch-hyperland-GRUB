@@ -1,0 +1,2 @@
+matugen-bin
+# quickshell-git          ← descomenta si querés la versión git más nueva (opcional)

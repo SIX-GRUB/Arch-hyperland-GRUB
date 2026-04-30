@@ -1,0 +1,39 @@
+# Archivos generados por el sistema
+*.lock
+*.log
+
+# Carpetas temporales
+/tmp/
+.cache/
+__pycache__/
+*.pyc
+
+# Configuraciones generadas por Matugen y Quickshell
+*.json
+*.conf
+colors.conf
+qs_colors.json
+qs_fastfetch.jsonc
+
+# Archivos de Plymouth generados
+*.plymouth
+
+# Directorios que no deben subirse
+system/plymouth/simple/resources/   # si querés excluir las imágenes grandes
+previews/
+
+# Archivos personales
+*.bak
+*\~
+.DS_Store
+
+# Nix files (por si quedaron residuos)
+*.nix
+shell.nix
+default.nix
+flake.lock
+flake.nix
+
+# Archivos de AUR helpers
+.yay/
+.paru/
